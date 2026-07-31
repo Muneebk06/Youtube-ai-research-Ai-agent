@@ -1,0 +1,14 @@
+# Environments
+.env
+__pycache__/
+venv/
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+youtube_ai/
+
+# Docker
+.dockerignore
