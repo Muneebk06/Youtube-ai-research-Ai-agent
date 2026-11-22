@@ -1,4 +1,3 @@
-````markdown
 # 🎥 YouTube AI Research Agent
 
 An autonomous AI agent engineered to research, analyze, and summarize YouTube videos. Built with a full-stack architecture, the agent dynamically selects tools to fetch video transcripts, extract metadata, and synthesize technical summaries without hallucinating.
@@ -35,8 +34,8 @@ Make sure you have **Docker Desktop** installed and running.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Muneebk06/youtube-ai-research-agent.git
-cd youtube-ai-research-agent
+git clone https://github.com/Muneebk06/Youtube-ai-research-Ai-agent.git
+cd Youtube-ai-research-Ai-agent
 ```
 
 ### 2. Set Up Environment Variables
@@ -83,6 +82,3 @@ The agent follows a recursive reasoning loop. It accepts a user query, formulate
 AI Engineering Undergraduate
 
 - GitHub: https://github.com/Muneebk06
-````
-
-x
